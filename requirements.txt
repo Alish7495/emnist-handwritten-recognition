@@ -1,0 +1,10 @@
+tensorflow
+keras
+keras-tuner
+torch
+torchvision
+Augmentor
+numpy
+matplotlib
+scikit-learn
+pillow
